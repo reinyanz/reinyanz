@@ -24,5 +24,3 @@
  | <img width="457.5" height="44.7" alt="DIVIDER" src="https://github.com/user-attachments/assets/20d84ca6-d83f-4582-b808-89798744d479" /> </br> _ㅤㅤㅤI don't mainly yumeship !! but I am selective & non-sharing_ </br> _with some of my f/o's_ </br> ㅤ</br> ⤷ Leona Kingscholar - Non-Sharing </br> ⤷ Casper / Grim (ADWD) - Non-Sharing </br> ⤷ Juis Kojika - Selective Sharing </br> ⤷ Jade Leech - Non-Sharing </br> ㅤ</br> <sub> will be updated irregularly </sub> | <img width="368" height="368" alt="#4" src="https://github.com/user-attachments/assets/1d581908-4e21-4945-8cf1-6859290ade1c" />|
 | :---          | ------------- |
 </details>
-
- !! UNDER CONSTRUCTION !!
