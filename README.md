@@ -1,4 +1,4 @@
-ㅤㅤ゛ㅤ**さあ聞かせてよ ㅤ𝘞𝘏𝘐𝘊𝘏 𝘖𝘕𝘌 𝘞𝘖𝘜𝘓𝘋 𝘠𝘖𝘜 𝘉𝘌𝘛 𝘖𝘕？**
+ㅤㅤㅤㅤ ゛ㅤ**さあ聞かせてよ ㅤ𝘞𝘏𝘐𝘊𝘏 𝘖𝘕𝘌 𝘞𝘖𝘜𝘓𝘋 𝘠𝘖𝘜 𝘉𝘌𝘛 𝘖𝘕？**
 
 <div align="center">
 
@@ -16,6 +16,13 @@
  
  | <img width="368" height="368" alt="#3" src="https://github.com/user-attachments/assets/3adbb6bd-161a-42a6-9276-290c0d3418ac" />  | <img width="457.5" height="44.7" alt="DIVIDER" src="https://github.com/user-attachments/assets/20d84ca6-d83f-4582-b808-89798744d479" /> </br> _ㅤㅤ[Basic DNI criteria](https://dni-criteria.carrd.co/) , some - <ins> not all </ins> - yumeship doubles,_ </br> _if you constantly vent to me. I don't mind venting, just not_ </br> _everytime we talk or like ask b4 u vent.ㅤIf you have issues_ </br> _with my friends, unless its genuinely problematic_ </br> _and I'm unaware, just block me too. If you attack, doxx, etc._ </br> _your yumeship doubles or anyone in general._ </br> ㅤㅤㅤㅤ</br> _If u don't violate any of whats listed, feel free_ </br> _to interact w/ me!_ |
 | ------------- | :---          |
+</details>
+
+<details>
+<summary> ㅤＹＵＭＥＳＨＩＰＳㅤㅤ★ </summary>
+ 
+ | <img width="457.5" height="44.7" alt="DIVIDER" src="https://github.com/user-attachments/assets/20d84ca6-d83f-4582-b808-89798744d479" /> </br> _ㅤㅤㅤI don't mainly yumeship !! but I am selective & non-sharing_ </br> _with some of my f/o's_ </br> ㅤ</br> ⤷ Leona Kingscholar - Non-Sharing </br> ⤷ Casper / Grim (ADWD) - Non-Sharing </br> ⤷ Juis Kojika - Selective Sharing </br> ⤷ Jade Leech - Non-Sharing </br> ㅤ</br> <sub> will be updated irregularly </sub> | <img width="368" height="368" alt="#4" src="https://github.com/user-attachments/assets/1d581908-4e21-4945-8cf1-6859290ade1c" />|
+| :---          | ------------- |
 </details>
 
  !! UNDER CONSTRUCTION !!
